@@ -37,10 +37,7 @@ git push -u origin main
 ```
 
 ## Deploy free on Streamlit Community Cloud
-
-1. Push to GitHub (above).
-2. Go to <https://share.streamlit.io> → **New app** → pick the repo, branch `main`, file `app.py`.
-3. Optional: in **Advanced settings → Secrets** add `ANTHROPIC_API_KEY = "sk-ant-..."`.
+https://doodlevibe.streamlit.app/
 
 ## Docker
 

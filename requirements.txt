@@ -1,0 +1,8 @@
+streamlit==1.38.0
+streamlit-drawable-canvas==0.9.3
+numpy
+pyarrow
+Pillow>=10.0
+requests>=2.31
+torch>=2.1
+transformers>=4.40,<5

@@ -1,0 +1,8 @@
+# Tool configuration only (no [project] table, so Streamlit Cloud keeps using requirements.txt).
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E501", "B008", "E741", "B905"]
